@@ -1,16 +1,38 @@
-## Hi there 👋
+# Issa Alaraify
 
-<!--
-**IssaAlaraify/IssaAlaraify** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Final-year Computer Engineering student at Al-Balqa Applied University (FET).
+- Interested in Cybersecurity, Blue Team, SOC Operations, and Network Security.
+- NCSC Cyber Warriors training participant.
+- Currently preparing for CCNA and CompTIA Security+ certifications.
+- Building hands-on cybersecurity labs and documenting practical experience.
+
+## Technical Skills
+
+- Networking & Network Security
+- Windows & Linux
+- Wireshark & Nmap
+- Vulnerability Assessment
+- Penetration Testing Fundamentals
+
+## Current Learning Focus
+
+- Security Information and Event Management (SIEM)
+- Security Monitoring & Threat Detection
+- Intrusion Detection and Prevention (IDS/IPS)
+- Incident Response
+- Digital Forensics
+- Threat Intelligence
+
+## Projects
+
+Currently preparing my first project:
+
+- Security Monitoring & SOC Operations Lab
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/issa-alaraify/)
