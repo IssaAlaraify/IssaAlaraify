@@ -35,4 +35,6 @@ Currently preparing my first project:
 
 ## Connect with Me
 
+issa.alaraify@gmail.com
+
 [LinkedIn](https://www.linkedin.com/in/issa-alaraify/)
